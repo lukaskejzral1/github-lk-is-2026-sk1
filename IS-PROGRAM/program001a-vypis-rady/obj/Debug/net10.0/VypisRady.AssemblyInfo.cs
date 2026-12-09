@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("VypisRady")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a8b4943d6194aadbbd2bf5e528fcac6aa7e77c06")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36f313a3a6f5b1ae5e4607dc77431be8775e5ef8")]
 [assembly: System.Reflection.AssemblyProductAttribute("VypisRady")]
 [assembly: System.Reflection.AssemblyTitleAttribute("VypisRady")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
