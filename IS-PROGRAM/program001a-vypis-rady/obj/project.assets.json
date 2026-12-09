@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/lukaskejzral/Documents/PROGRAMOVANI /git/github-lk-is-2026-sk1/IS-PROGRAM/VypisRady.csproj",
+      "projectUniqueName": "/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/VypisRady.csproj",
       "projectName": "VypisRady",
-      "projectPath": "/Users/lukaskejzral/Documents/PROGRAMOVANI /git/github-lk-is-2026-sk1/IS-PROGRAM/VypisRady.csproj",
+      "projectPath": "/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/VypisRady.csproj",
       "packagesPath": "/Users/lukaskejzral/.nuget/packages/",
-      "outputPath": "/Users/lukaskejzral/Documents/PROGRAMOVANI /git/github-lk-is-2026-sk1/IS-PROGRAM/obj/",
+      "outputPath": "/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/lukaskejzral/.nuget/NuGet/NuGet.Config"

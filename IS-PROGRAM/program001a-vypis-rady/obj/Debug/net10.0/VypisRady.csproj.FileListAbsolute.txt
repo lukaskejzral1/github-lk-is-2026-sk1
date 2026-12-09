@@ -13,3 +13,18 @@
 /Users/lukaskejzral/Documents/PROGRAMOVANI /git/github-lk-is-2026-sk1/IS-PROGRAM/obj/Debug/net10.0/VypisRady.pdb
 /Users/lukaskejzral/Documents/PROGRAMOVANI /git/github-lk-is-2026-sk1/IS-PROGRAM/obj/Debug/net10.0/VypisRady.genruntimeconfig.cache
 /Users/lukaskejzral/Documents/PROGRAMOVANI /git/github-lk-is-2026-sk1/IS-PROGRAM/obj/Debug/net10.0/ref/VypisRady.dll
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/bin/Debug/net10.0/VypisRady
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/bin/Debug/net10.0/VypisRady.deps.json
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/bin/Debug/net10.0/VypisRady.runtimeconfig.json
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/bin/Debug/net10.0/VypisRady.dll
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/bin/Debug/net10.0/VypisRady.pdb
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/Debug/net10.0/VypisRady.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/Debug/net10.0/VypisRady.AssemblyInfoInputs.cache
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/Debug/net10.0/VypisRady.AssemblyInfo.cs
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/Debug/net10.0/VypisRady.csproj.CoreCompileInputs.cache
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/Debug/net10.0/VypisRady.sourcelink.json
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/Debug/net10.0/VypisRady.dll
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/Debug/net10.0/refint/VypisRady.dll
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/Debug/net10.0/VypisRady.pdb
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/Debug/net10.0/VypisRady.genruntimeconfig.cache
+/Users/lukaskejzral/RiderProjects/github-lk-is-2026-sk1/IS-PROGRAM/program001a-vypis-rady/obj/Debug/net10.0/ref/VypisRady.dll
